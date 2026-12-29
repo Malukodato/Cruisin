@@ -1,4 +1,4 @@
-/* Gerado por scripts/kods.mjs a partir do KoDS (Koda Design System), versão do artefato 1797190716-3f03. Não edite à mão. */
+/* Gerado por scripts/kods.mjs a partir do KoDS (Koda Design System), versão do artefato 1798548399-618d. Não edite à mão. */
 :root{
   --kods-roadmap-track-done:var(--kods-brand);
   --kods-roadmap-track-todo:var(--kods-line-field);
@@ -89,7 +89,7 @@
   --kods-content-disabled:#8b8b8b;
   --kods-line:#454545;
   --kods-line-subtle:#d3d3d3;
-  --kods-line-field:#8b8b8b;
+  --kods-line-field:#7a7a7a;
   --kods-inverse:#454545;
   --kods-on-inverse:#ffffff;
   --kods-inverse-hover:#2b2b2b;
@@ -104,14 +104,14 @@
   --kods-info:#3a75e9;
   --kods-info-text:#2f62d0;
   --kods-success:#2ca54e;
-  --kods-success-text:#1e7e3e;
+  --kods-success-text:#1a7036;
   --kods-warning:#bcaa09;
-  --kods-warning-text:#8a6d00;
+  --kods-warning-text:#7a6000;
   --kods-danger:#dc3535;
   --kods-danger-text:#c62828;
   --kods-overlay:rgba(0, 0, 0, 0.5);
   --kods-gradient-from:#ffffff;
-  --kods-gradient-to:#9b9b9b;
+  --kods-gradient-to:#bdbdbd;
   --kods-on-media:#ffffff;
   --kods-media-scrim:rgba(0, 0, 0, 0.55);
   --kods-shadow-card:0 2px 8px rgba(0, 0, 0, 0.1);
